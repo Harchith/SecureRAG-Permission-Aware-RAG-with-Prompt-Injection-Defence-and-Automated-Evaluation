@@ -1,0 +1,10 @@
+scikit-learn
+scipy
+numpy
+matplotlib
+fastapi
+uvicorn
+pydantic
+chromadb
+pytest
+httpx
